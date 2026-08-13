@@ -8,6 +8,7 @@ import Hero from './hero'
 import About from './about'
 import Services from './service'
 import Footer from './footer'
+import Contact from './contact'
 function App() {
   const [count, setCount] = useState(0)
 
@@ -17,6 +18,7 @@ function App() {
      <Hero />
      <About />
      <Services />
+     <Contact />
      <Footer />
     </>
   )
